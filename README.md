@@ -1,8 +1,8 @@
-PROJECT TITLE: Parking Slot Application (GUI Parking Spot System)
 
-AUTHORS: Yugma
+###  TITLE 
+Parking Slot Application (GUI Parking Spot System)
 
-PURPOSE OF PROJECT:
+### PURPOSE OF PROJECT:
 A small Java Swing application that manages the staff and visitor parking slots of a
 company car park. Every slot is shown as a coloured button. Users can add and delete
 slots, park a car, find a car, remove a car and list all slots. The time a car is parked,
@@ -10,20 +10,24 @@ how long it has been parked and the parking fee ($10 per hour, any part of an ho
 charged as a full hour) are recorded and shown. All input and output uses GUI dialogs -
 there is no console interface.
 
-CLASSES:
+
+### CLASSES:
   ParkingSystemGUI - the window and all user interaction (the only user-interface class)
   CarPark          - keeps the list of slots and applies the rules
   ParkingSlot      - one slot (ID, type, and the car parked in it)
   Car              - a car (rego, owner, make, model, staff or visitor, parking time, fee)
 
-HOW TO START THIS PROJECT:
+
+### HOW TO START THIS PROJECT:
 1. Open the folder as a project (Project > Open Project).
 2. Click Compile.
 3. Right-click the class ParkingSystemGUI.
 
-USER INSTRUCTIONS:
 
-Window layout
+### USER INSTRUCTIONS:
+
+
+### Window layout
   - Left column   (burnt orange heading) : Staff slots.
   - Middle column (forest green heading) : Visitor slots.
   - Right column  : the seven operation buttons.
@@ -33,11 +37,13 @@ Window layout
              lavender    = occupied slot
   - The program starts with staff slots S001-S004 and visitor slots V001-V005.
 
-Formats
+
+### Formats
   - Slot ID: one capital letter + 3 digits, e.g. S001, V005, A111.
   - Car registration: one capital letter + 5 digits, e.g. T12345.
 
-Operations (buttons on the right)
+
+### Operations (buttons on the right)
   List all car slots : a table of every slot with its type, status and, for parked cars,
                        the rego, make, model, owner, parking time, parked length and fee.
 
@@ -60,11 +66,13 @@ Operations (buttons on the right)
   Exit               : asks for confirmation, then closes the program.
                        (Closing the window with the X button asks the same question.)
 
-Shortcut - click a slot
+
+### Shortcut - click a slot
   Click a FREE slot      -> choose "Park a car here" or "Delete this slot".
   Click an OCCUPIED slot -> choose "Show car details" or "Remove car".
 
-Error messages
+
+### Error messages
   - Wrong format: "Incorrect format. Please enter the correct slot ID format, e.g. A111"
     (or the car registration format, e.g. T12345).
   - Correct format but not found: "Slot A111 does not exist" or
@@ -76,6 +84,6 @@ Error messages
 
 
 
-### ✨ Image Preview
+### Image Preview
 
 Screenshot/image-preview.png
