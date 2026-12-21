@@ -73,3 +73,9 @@ Error messages
     car already parked in another slot, deleting an occupied slot, empty owner/make/model)
     are also explained in a pop-up message and nothing is changed.
   - Press Cancel in any dialog to give up the operation without changing anything.
+
+
+
+### ✨ Image Preview
+
+Screenshot/image-preview.png
