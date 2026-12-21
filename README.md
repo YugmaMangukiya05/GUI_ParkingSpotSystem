@@ -85,5 +85,5 @@ there is no console interface.
 
 
 ### Image Preview
+![GUI_ParkingSpotSystem](Screenshot/image-preview.png)
 
-Screenshot/image-preview.png
